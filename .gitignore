@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+*.pem
+id_rsa
+*.log
+*.bak
+*.save*
+traffic.log
