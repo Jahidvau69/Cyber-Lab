@@ -4,6 +4,7 @@ import socket
 import shutil
 import platform
 import subprocess
+from command_center import command_center
 
 G = "\033[1;92m"
 C = "\033[1;96m"
@@ -76,6 +77,7 @@ def dashboard():
 """ + RESET)
     print(C + "             C Y B E R L A B  PRO" + RESET)
     print("\033[1;92m" + "     𝗗𝗘𝗩: 𝗝𝟰𝗛𝟭𝗗 𝗩𝟰𝗨" + RESET)
+    print("\033[1;92m" + "     𝗙𝗕: 𝗔𝗹𝗳𝗮 𝗝𝗮𝗵𝗶𝗱" + RESET)
     line()
 
     print(C + "\n  [ SYSTEM INTELLIGENCE ]" + RESET)
@@ -101,6 +103,7 @@ def dashboard():
   [05] TRAFFIC DETECTOR
   [06] LOCAL FLASK SERVER
   [07] REFRESH DASHBOARD
+  [08] COMMAND CENTER
   [00] EXIT
 """ + RESET)
     line()
@@ -160,6 +163,9 @@ def main():
 
         elif c == "7":
             continue
+
+        elif c == "8":
+            command_center()
 
         elif c == "0":
             print(G + "STAY SECURE. CYBERLAB OFFLINE." + RESET)
